@@ -1,0 +1,148 @@
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Patients: 0
+Appointments: 0
+Waiting: 0
+Actions in history: 0
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Invalid Choice
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Invalid input, enter a number: Enter patient ID: Enter name: Enter phone: Patient added
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Enter name: Enter phone: Patient added
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter appointment ID: Enter patient ID: Enter doctor name: Enter slot (1-10): Appointment booked
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter appointment ID: Enter patient ID: Enter doctor name: Enter slot (1-10): Appointment booked
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Schedule sorted by slot:
+  Appt: 2  Patient: 200  Dr. Samir  Slot: 1
+  Appt: 1  Patient: 100  Dr. Samir  Slot: 2
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Patient added to the queue
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Patient added to the queue
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Front -> 200 100 <- Rear
+Waiting: 2 of 5
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Now with the doctor:
+  ID: 200  Name: Youssef  Phone: 01034343434
+  Appt: 2  Patient: 200  Dr. Samir  Slot: 1
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Patient deleted
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Now with the doctor:
+  ID: 100  Name: Laila  Phone: 01012121212
+  Appt: 1  Patient: 100  Dr. Samir  Slot: 2
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Patients: 1
+Appointments: 0
+Waiting: 0
+Actions in history: 0
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Goodbye

@@ -1,0 +1,228 @@
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: No patients
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Enter name: Enter phone: Patient added
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Enter name: Enter phone: Phone must be 11 digits
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Enter name: Enter phone: Patient added
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Enter name: Enter phone: Patient added
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Enter name: Enter phone: Patient added
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Enter name: Enter phone: Patient added
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Enter name: Enter phone: Patient added
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Enter name: Enter phone: Patient added
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: This ID already exists
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Invalid input, enter a number: ID must be positive
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Inorder:
+  ID: 20  Name: Sara  Phone: 01011112222
+  ID: 30  Name: Mona  Phone: 01122334455
+  ID: 40  Name: Ali  Phone: 01055556666
+  ID: 50  Name: Ahmed  Phone: 01012345678
+  ID: 60  Name: Hana  Phone: 01077778888
+  ID: 70  Name: Omar  Phone: 01233445566
+  ID: 99  Name: Karim  Phone: 01099990000
+Preorder:
+  ID: 50  Name: Ahmed  Phone: 01012345678
+  ID: 30  Name: Mona  Phone: 01122334455
+  ID: 20  Name: Sara  Phone: 01011112222
+  ID: 40  Name: Ali  Phone: 01055556666
+  ID: 70  Name: Omar  Phone: 01233445566
+  ID: 60  Name: Hana  Phone: 01077778888
+  ID: 99  Name: Karim  Phone: 01099990000
+Postorder:
+  ID: 20  Name: Sara  Phone: 01011112222
+  ID: 40  Name: Ali  Phone: 01055556666
+  ID: 30  Name: Mona  Phone: 01122334455
+  ID: 60  Name: Hana  Phone: 01077778888
+  ID: 99  Name: Karim  Phone: 01099990000
+  ID: 70  Name: Omar  Phone: 01233445566
+  ID: 50  Name: Ahmed  Phone: 01012345678
+Total patients: 7
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID:   ID: 40  Name: Ali  Phone: 01055556666
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Patient not found
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Enter new name: Enter new phone: Patient updated
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Patient deleted
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Patient deleted
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Patient deleted
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Inorder:
+  ID: 30  Name: Mona_Adel  Phone: 01100000000
+  ID: 40  Name: Ali  Phone: 01055556666
+  ID: 60  Name: Hana  Phone: 01077778888
+  ID: 99  Name: Karim  Phone: 01099990000
+Preorder:
+  ID: 60  Name: Hana  Phone: 01077778888
+  ID: 30  Name: Mona_Adel  Phone: 01100000000
+  ID: 40  Name: Ali  Phone: 01055556666
+  ID: 99  Name: Karim  Phone: 01099990000
+Postorder:
+  ID: 40  Name: Ali  Phone: 01055556666
+  ID: 30  Name: Mona_Adel  Phone: 01100000000
+  ID: 99  Name: Karim  Phone: 01099990000
+  ID: 60  Name: Hana  Phone: 01077778888
+Total patients: 4
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter patient ID: Patient not found
+
+===== Clinic Appointment Desk =====
+Patients : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Schedule : 6-Book  7-Cancel  8-Search  9-Display
+           10-Sort by slot  11-Search by slot
+Queue    : 12-Patient arrived  13-Call next  14-Display
+History  : 15-Undo  16-Display
+17-Summary  0-Exit
+Enter your choice: Goodbye
