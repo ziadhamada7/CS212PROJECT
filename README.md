@@ -3,6 +3,8 @@
 A console program in C++ for a small clinic front desk. The receptionist adds patients, books appointments
 with doctors, puts arrived patients in a waiting queue, calls them in order, and can undo the last action.
 
+**Project URL:** https://github.com/ziadhamada7/CS212PROJECT
+
 All data structures are written by us (no STL containers): **Stack, Queue, Linked List and BST**.
 The code is C++17 and uses only `<iostream>` and `<string>`, like the labs.
 
@@ -10,10 +12,10 @@ The code is C++17 and uses only `<iostream>` and `<string>`, like the labs.
 
 | Name | ID | Section | Part |
 |------|----|---------|------|
-| Ziad Hamada Abdulaziz Abdel-Aty mohamed (Team Leader) | 200068623 | F1 | BST (patients) - `patients.h` |
+| Ziad Hamada Abdulaziz Abdel-Aty Mohamed (Team Leader) | 200068623 | F1 | BST (patients) - `patients.h` |
 | Youssef Mohamed Ramadan Mahmoud | 200069161 | F1 | Stack (undo / history) - `history.h` |
 | Mohamed Rizq Fouad Rizq Khedr | 200069215 | F2 | Bubble Sort, Binary Search and testing - `sortsearch.h` |
-| Ammar Nasr Abdullah Mohamed hassan Basywny | 200075862 | F1 | Circular Queue (waiting) - `waiting.h` |
+| Ammar Nasr Abdullah Mohamed Hassan Basywny | 200075862 | F1 | Circular Queue (waiting) - `waiting.h` |
 | Omar Mahmoud Fayez Sayed Mohamed | 200075874 | F1 | Menu, integration and documentation - `main.cpp` |
 | Kareem Gamal Eldin Abdel Salam Mohamed Nasa | 200076986 | F1 | Linked List (doctor schedules) - `schedule.h` |
 

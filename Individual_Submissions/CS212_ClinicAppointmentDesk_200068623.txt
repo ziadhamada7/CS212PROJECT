@@ -1,0 +1,22 @@
+COURSE: CS212 – Data Structures
+
+PROJECT INFORMATION:
+Project Title: Clinic Appointment Desk
+Project Number: 11
+Team ID / Number: 11
+Registered Practical Section: CRN 7200 (F1)
+
+STUDENT INFORMATION:
+Student Name: Ziad Hamada Abdulaziz Abdel-Aty Mohamed
+Student University ID: 200068623
+
+TEAM MEMBERS:
+1. Ziad Hamada Abdulaziz Abdel-Aty Mohamed – 200068623
+2. Youssef Mohamed Ramadan Mahmoud – 200069161
+3. Mohamed Rizq Fouad Rizq Khedr – 200069215
+4. Ammar Nasr Abdullah Mohamed Hassan Basywny – 200075862
+5. Omar Mahmoud Fayez Sayed Mohamed – 200075874
+6. Kareem Gamal Eldin Abdel Salam Mohamed Nasa – 200076986
+
+PROJECT URL
+https://github.com/ziadhamada7/CS212PROJECT

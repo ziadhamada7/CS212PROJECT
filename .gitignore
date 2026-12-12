@@ -1,0 +1,14 @@
+.vs/
+out/
+build/
+Debug/
+Release/
+x64/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.user
+*.suo
+CMakeCache.txt
+CMakeFiles/
